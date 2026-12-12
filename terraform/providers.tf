@@ -4,15 +4,15 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 6.62"
+      version = "~> 6.75"
     }
     auth0 = {
       source  = "auth0/auth0"
-      version = "~> 1.4"
+      version = "~> 1.64"
     }
     random = {
       source  = "hashicorp/random"
-      version = "~> 3.6"
+      version = "~> 3.9"
     }
   }
 }
